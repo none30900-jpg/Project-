@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إرسال تقرير غياب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>صفحة إرسال تقرير الغياب لولي الأمر</h1>
+
+    <form id="absenceForm">
+      <label for="studentID">السجل المدني</label>
+      <input type="number" name="studentID" id="studentID" required>
+      
+      <label for="studentName">اسم الطالب:</label>
+      <input type="text" id="studentName" name="studentName" required>
+
+      <label for="grade">الصف:</label>
+      <input type="text" id="grade" name="grade" required>
+
+      <label for="reason">سبب الغياب:</label>
+      <textarea id="reason" name="reason" rows="4" required></textarea>
+
+      <button type="submit">إرسال التقرير</button>
+    </form>
+
+    <p id="successMessage" style="display:none; color: green;">تم إرسال التقرير بنجاح ✅</p>
+
+    <button onclick="location.href='index.html'">رجوع للرئيسية</button>
+  </div>
+
+  <script>
+    document.getElementById('absenceForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('successMessage').style.display = 'block';
+      this.reset();
+    });
+  </script>
+</body>
+</html>

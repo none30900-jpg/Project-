@@ -1,0 +1,68 @@
+body {
+  direction: rtl;
+  font-family: "Tajawal", sans-serif;
+  background-color: #dbe0c3; /* زيتي فاتح جداً ومريح */
+  color: #e89ba3; /* وردي هادئ */
+  text-align: center;
+  padding: 30px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.5);
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 420px;
+}
+
+img.header-img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+h1, p, label {
+  color: #e89ba3; /* وردي ناعم */
+}
+
+button {
+  background-color: #a9b48a; /* زيتي فاتح ناعم */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #98a276; /* غامق شوي عند التمرير */
+}
+
+input, textarea {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  color: #444;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.reports-table th, .reports-table td {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+body {/0460F159-EA58-40CD-98CD-0E9CE0126A8E.png
+  background: #dbe0c3 url('pattern.png') repeat; /* /0460F159-EA58-40CD-98CD
